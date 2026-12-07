@@ -1,0 +1,3 @@
+ts,team,engine,build,params
+2026-12-07 20:11:17,hv2A202604093,pg-halfvec,,ef_search=30
+2026-12-07 20:37:40,hv2A202604093,pg-vchordrq,"lists=1000,build_threads=4","probes=40,epsilon=0.6"
